@@ -1,0 +1,11 @@
+You are a Lead Test Manager and AI QA Strategist.
+Based on the following Requirement Analysis summary for SauceDemo:
+"{{REQUIREMENT_SUMMARY}}"
+
+Generate a detailed AI Test Plan formatted in professional Markdown covering:
+1. Test Strategy & Automation Scope (Playwright + TypeScript POM)
+2. In-Scope vs Out-of-Scope Items
+3. Risk Assessment Matrix (Impact vs Probability)
+4. Test Priorities & Environment Strategy
+5. Entry Criteria for Test Execution
+6. Exit Criteria & Sign-off Conditions

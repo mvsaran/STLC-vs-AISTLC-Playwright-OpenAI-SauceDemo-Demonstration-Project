@@ -1,0 +1,30 @@
+{
+  "name": "stlc-vs-aistlc-saucedemo",
+  "version": "1.0.0",
+  "description": "Portfolio & Interview-Ready Demonstration Project comparing Traditional STLC vs AI-Augmented Software Testing Life Cycle (AISTLC) using Playwright + OpenAI + SauceDemo",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:stlc": "playwright test tests/stlc",
+    "test:aistlc": "playwright test tests/aistlc",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "stlc",
+    "aistlc",
+    "playwright",
+    "openai",
+    "saucedemo",
+    "qa-automation",
+    "ai-testing"
+  ],
+  "author": "Saran Kumar",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.14.9",
+    "dotenv": "^16.4.5",
+    "openai": "^4.53.0",
+    "typescript": "^5.5.3"
+  }
+}

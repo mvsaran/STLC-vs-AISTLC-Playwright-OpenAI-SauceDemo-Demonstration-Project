@@ -1,0 +1,75 @@
+{
+  "validUsernames": [
+    "standard_user",
+    "problem_user"
+  ],
+  "invalidUsernames": [
+    "locked_out_user",
+    "non_existent_user"
+  ],
+  "checkoutUsers": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "postalCode": "90210",
+      "category": "Valid"
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "postalCode": "W1A 1AA",
+      "category": "Valid"
+    },
+    {
+      "firstName": "A",
+      "lastName": "B",
+      "postalCode": "12345",
+      "category": "Boundary"
+    },
+    {
+      "firstName": "ExtremelyLongFirstNameThatExceedsNormalLimits",
+      "lastName": "ExtremelyLongLastNameThatExceedsNormalLimits",
+      "postalCode": "12345678901234567890",
+      "category": "Boundary"
+    },
+    {
+      "firstName": "Robert'); DROP TABLE Students;--",
+      "lastName": "Smith",
+      "postalCode": "10001",
+      "category": "SQLi"
+    },
+    {
+      "firstName": "<script>alert('XSS')</script>",
+      "lastName": "Doe",
+      "postalCode": "75001",
+      "category": "XSS"
+    },
+    {
+      "firstName": "Anna",
+      "lastName": "O'Neil",
+      "postalCode": "ABCDE",
+      "category": "Invalid"
+    },
+    {
+      "firstName": "😊",
+      "lastName": "Emoji",
+      "postalCode": "00000",
+      "category": "Invalid"
+    },
+    {
+      "firstName": " LeadingSpace",
+      "lastName": "TrailingSpace ",
+      "postalCode": "1234",
+      "category": "Invalid"
+    }
+  ],
+  "sqlInjectionPayloads": [
+    "' OR '1'='1",
+    "admin' --",
+    "1'; DROP TABLE orders; --"
+  ],
+  "xssPayloads": [
+    "<script>alert('XSS')</script>",
+    "<img src=x onerror=alert(1)>"
+  ]
+}

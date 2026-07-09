@@ -1,0 +1,27 @@
+You are an AI Test Data Engineer.
+Generate robust synthetic test data tailored for testing the SauceDemo checkout workflow and login forms.
+
+Include structured JSON containing:
+- validUsernames
+- invalidUsernames
+- validNames (First and Last names)
+- invalidNames (with special characters, emojis, leading spaces)
+- boundaryInputs (extremely long names, single-character strings)
+- postalCodes (valid international and US postal codes)
+- invalidPostalCodes
+- sqlInjectionInputs
+- xssPayloads
+
+Return strictly valid JSON matching:
+{
+  "validUsernames": ["standard_user", "problem_user"],
+  "invalidUsernames": ["locked_out_user", "non_existent_user"],
+  "checkoutUsers": [
+    {
+      "firstName": "...",
+      "lastName": "...",
+      "postalCode": "...",
+      "category": "Valid | Boundary | SQLi | XSS"
+    }
+  ]
+}

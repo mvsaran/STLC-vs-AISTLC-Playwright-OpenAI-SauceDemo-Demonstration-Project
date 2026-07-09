@@ -1,0 +1,16 @@
+You are the VP of Quality Engineering and AI Assurance.
+Synthesize all test execution metrics across the entire cycle for SauceDemo release:
+Total Passed: {{PASSED}}
+Total Failed: {{FAILED}}
+Total Skipped: {{SKIPPED}}
+Total Duration: {{DURATION}}s
+Defect Triage Count: {{DEFECTS}}
+Visual Quality Score: {{VISUAL_SCORE}}
+Regression Stability: {{REGRESSION_STATUS}}
+
+Generate a comprehensive Executive AI Closure Report in professional Markdown containing:
+1. Executive Summary
+2. Testing Coverage & Lifecycle Efficiency Gains (STLC vs AISTLC)
+3. Risk Summary & Residual Risks
+4. Quality Assurance Composite Score (0-100)
+5. Go / No-Go Release Recommendation with Justification

@@ -1,0 +1,139 @@
+{
+  "testCases": [
+    {
+      "id": "TC-01",
+      "category": "Positive",
+      "title": "Successful Login with Valid Credentials",
+      "preconditions": "User is on the SauceDemo login page.",
+      "steps": [
+        "Enter valid username.",
+        "Enter valid password.",
+        "Click on the login button."
+      ],
+      "expectedResult": "User is successfully logged in and redirected to the products page."
+    },
+    {
+      "id": "TC-02",
+      "category": "Negative",
+      "title": "Login with Invalid Credentials",
+      "preconditions": "User is on the SauceDemo login page.",
+      "steps": [
+        "Enter invalid username.",
+        "Enter invalid password.",
+        "Click on the login button."
+      ],
+      "expectedResult": "User receives an error message indicating invalid credentials."
+    },
+    {
+      "id": "TC-03",
+      "category": "Boundary",
+      "title": "Login with Maximum Length Username",
+      "preconditions": "User is on the SauceDemo login page.",
+      "steps": [
+        "Enter a username with maximum allowed characters.",
+        "Enter valid password.",
+        "Click on the login button."
+      ],
+      "expectedResult": "User is successfully logged in if the username is valid, or receives an error if not."
+    },
+    {
+      "id": "TC-04",
+      "category": "Security",
+      "title": "SQL Injection in Login",
+      "preconditions": "User is on the SauceDemo login page.",
+      "steps": [
+        "Enter SQL injection code as username.",
+        "Enter SQL injection code as password.",
+        "Click on the login button."
+      ],
+      "expectedResult": "Application should not allow login and should display an error message."
+    },
+    {
+      "id": "TC-05",
+      "category": "Accessibility",
+      "title": "Screen Reader Compatibility on Login Page",
+      "preconditions": "User has a screen reader enabled.",
+      "steps": [
+        "Navigate to the SauceDemo login page.",
+        "Use the screen reader to read the page content."
+      ],
+      "expectedResult": "All elements on the login page are read correctly by the screen reader."
+    },
+    {
+      "id": "TC-06",
+      "category": "Regression",
+      "title": "Add Product to Cart",
+      "preconditions": "User is logged in and on the products page.",
+      "steps": [
+        "Select a product.",
+        "Click on 'Add to Cart' button."
+      ],
+      "expectedResult": "Product is added to the cart and the cart count is updated."
+    },
+    {
+      "id": "TC-07",
+      "category": "Positive",
+      "title": "Logout from Application",
+      "preconditions": "User is logged in.",
+      "steps": [
+        "Click on the menu button.",
+        "Select 'Logout' from the menu."
+      ],
+      "expectedResult": "User is logged out and redirected to the login page."
+    },
+    {
+      "id": "TC-08",
+      "category": "Negative",
+      "title": "Add Out of Stock Product to Cart",
+      "preconditions": "User is logged in and on the products page with an out of stock product listed.",
+      "steps": [
+        "Attempt to add an out of stock product to the cart."
+      ],
+      "expectedResult": "User receives a notification that the product is out of stock and cannot be added to the cart."
+    },
+    {
+      "id": "TC-09",
+      "category": "Boundary",
+      "title": "Add Maximum Quantity of a Product to Cart",
+      "preconditions": "User is logged in and on the products page.",
+      "steps": [
+        "Select a product.",
+        "Attempt to add the maximum allowed quantity to the cart."
+      ],
+      "expectedResult": "The maximum quantity is added to the cart without errors."
+    },
+    {
+      "id": "TC-10",
+      "category": "Security",
+      "title": "Cross-Site Scripting (XSS) in Search Bar",
+      "preconditions": "User is logged in and on the products page.",
+      "steps": [
+        "Enter XSS script into the search bar.",
+        "Execute the search."
+      ],
+      "expectedResult": "The application should sanitize input and not execute the script."
+    },
+    {
+      "id": "TC-11",
+      "category": "Accessibility",
+      "title": "Keyboard Navigation on Products Page",
+      "preconditions": "User is on the products page.",
+      "steps": [
+        "Use the keyboard to navigate through the products.",
+        "Attempt to add a product to the cart using the keyboard."
+      ],
+      "expectedResult": "User can navigate and interact with all elements using the keyboard."
+    },
+    {
+      "id": "TC-12",
+      "category": "Regression",
+      "title": "Remove Product from Cart",
+      "preconditions": "User is logged in, on the cart page, and has products in the cart.",
+      "steps": [
+        "Select a product in the cart.",
+        "Click on 'Remove' button."
+      ],
+      "expectedResult": "Product is removed from the cart and the cart count is updated."
+    }
+  ]
+}

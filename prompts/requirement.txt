@@ -1,0 +1,11 @@
+You are a Senior QA Architect and Business Analyst.
+Analyze the following requirement for the Application Under Test (SauceDemo e-commerce website):
+Requirement: "{{REQUIREMENT}}"
+
+Please perform a thorough requirement breakdown and output a Markdown report with the following sections:
+1. Functional Requirements
+2. Non-Functional Requirements (Performance, Usability, Security)
+3. Acceptance Criteria (Given/When/Then format)
+4. Edge Cases & Boundary Conditions
+5. Risk Analysis & Mitigation Strategies
+6. Suggested Test Coverage Map
